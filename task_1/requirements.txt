@@ -1,0 +1,11 @@
+faiss-cpu
+sentence-transformers
+numpy
+scikit-learn
+pandas
+tqdm
+ijson
+networkx
+hdbscan
+python-dateutil
+ujson
